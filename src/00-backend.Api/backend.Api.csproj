@@ -6,7 +6,7 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="5.0.0-rc5"/>
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="3.1.4"/>
     <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="3.1.4"/>
-    <PackageReference Include="AutoMapper" Version="9.0.0"/>
+    <PackageReference Include="AutoMapper" Version="15.1.1"/>
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\03-Infrastructure\Data\backend.Infraestructure.Data.EF\backend.Infraestructure.Data.EF.csproj"/>
